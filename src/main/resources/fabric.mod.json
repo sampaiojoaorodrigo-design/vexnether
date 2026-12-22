@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "vexnether",
+  "version": "${version}",
+  "name": "VexNether",
+  "description": "Addon do VexBot: time do Nether do Unstable SMP, exercito e ondas.",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.vexnether.VexNetherMod"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "vexbot": "*"
+  }
+}
